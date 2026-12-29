@@ -1,28 +1,28 @@
-import garden from "@/assets/garden.jpg.asset.json";
-import hands from "@/assets/hands.jpg.asset.json";
-import handyman from "@/assets/handyman.jpg.asset.json";
-import hero from "@/assets/hero.jpg.asset.json";
-import heroLoop from "@/assets/courtyard-loop.mp4.asset.json";
-import meal from "@/assets/meal.jpg.asset.json";
-import park from "@/assets/park.jpg.asset.json";
-import reading from "@/assets/reading.jpg.asset.json";
-import room from "@/assets/room.jpg.asset.json";
-import walk from "@/assets/walk.jpg.asset.json";
+import garden from "@/assets/garden.jpg?url";
+import hands from "@/assets/hands.jpg?url";
+import handyman from "@/assets/handyman.jpg?url";
+import hero from "@/assets/hero.jpg?url";
+import heroLoop from "@/assets/courtyard-loop.mp4?url";
+import meal from "@/assets/meal.jpg?url";
+import park from "@/assets/park.jpg?url";
+import reading from "@/assets/reading.jpg?url";
+import room from "@/assets/room.jpg?url";
+import walk from "@/assets/walk.jpg?url";
 
 const unsplash = (id: string, width = 1200) =>
   `https://images.unsplash.com/photo-${id}?auto=format&fit=crop&w=${width}&q=72`;
 
 export const img = {
-  hero: hero.url,
-  heroLoop: heroLoop.url,
-  meal: meal.url,
-  hands: hands.url,
-  garden: garden.url,
-  room: room.url,
-  reading: reading.url,
-  walk: walk.url,
-  handyman: handyman.url,
-  park: park.url,
+  hero,
+  heroLoop,
+  meal,
+  hands,
+  garden,
+  room,
+  reading,
+  walk,
+  handyman,
+  park,
   food: unsplash("1490645935967-10de6ba17061"),
   cooking: unsplash("1551218808-94e220e084d2"),
   board: unsplash("1466637574441-749b8f19452f"),
