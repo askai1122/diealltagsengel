@@ -29,7 +29,7 @@ export const img = {
   amtsgarten: unsplash("1585320806297-9794b3e4eeae"),
   cafe: unsplash("1495474472287-4d71bcdd2085"),
   papers: unsplash("1450101499163-c8848c66ca85"),
-  calc: hands.url,
+  calc: hands,
   seedlings: unsplash("1466692476868-aef1dfb1e735"),
   phone: unsplash("1520923642038-b4259acecbd7"),
   living: unsplash("1502672260266-1c1ef2d93688"),
